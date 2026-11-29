@@ -17,24 +17,25 @@
 
 <!-- ROFL:BEGIN -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledger-dark.svg?v=6888"><img src="assets/ledger-light.svg?v=6888" width="100%" alt="ROFL ledger, height 6888"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledger-dark.svg?v=6889"><img src="assets/ledger-light.svg?v=6889" width="100%" alt="ROFL ledger, height 6889"></picture>
 
 | | |
 |---|---|
-| **height** | `6888` |
-| **tip** | `7cc2628393358aac54e0139cb8ef85075edf4bd20e3d6397c933ed70c7e916d1` |
+| **height** | `6889` |
+| **tip** | `edf4fa76102798246f4f79f37c4e010a1a90b469b107632e59dabd372b2d06bb` |
 | **difficulty** | `1.0`  (bits `0x1e100000`) |
-| **chainwork** | `3,862,535,174,013,960,724,158,737,811,002,957,870,368,524,109,893,499` expected hashes |
-| **supply** | `20999.99997649 ROFL` in `6889` unspent outputs |
+| **chainwork** | `3,862,535,174,013,960,724,158,737,811,002,957,870,368,524,110,942,074` expected hashes |
+| **supply** | `20999.99997650 ROFL` in `6890` unspent outputs |
 | **next reward** | `0.00000001 ROFL` |
-| **next retarget** | in `7` block(s) |
-| **next halving** | in `41` block(s) |
-| **transactions** | `6891` |
+| **next retarget** | in `6` block(s) |
+| **next halving** | in `40` block(s) |
+| **transactions** | `6892` |
 
 ### Recent blocks
 
 | # | hash | miner | message | txs | reward | mined |
 |--:|---|---|---|--:|--:|---|
+| `6889` | `edf4fa76102798246f4f…` | [@ram0verflow](https://github.com/ram0verflow) | `immutable - they cannot be changed for anyone` | `1` | `0.00000001` | 2026-11-29 02:51 UTC |
 | `6888` | `7cc2628393358aac54e0…` | [@longtime666999-dev](https://github.com/longtime666999-dev) | `gm from Oracle Cloud 1 (Montreal) &amp; longtime666999-dev` | `1` | `0.00000001` | 2026-11-28 22:55 UTC |
 | `6887` | `7f947f8e4c8664aa6cb6…` | [@longtime666999-dev](https://github.com/longtime666999-dev) | `gm from Oracle Cloud 2 (Montreal-Backup) &amp; longtime666999-dev` | `1` | `0.00000001` | 2026-11-28 22:41 UTC |
 | `6886` | `fcc0a5cdd29bfb444837…` | [@longtime666999-dev](https://github.com/longtime666999-dev) | `gm from Oracle Cloud 1 (Montreal) &amp; longtime666999-dev` | `1` | `0.00000001` | 2026-11-28 22:24 UTC |
@@ -44,7 +45,6 @@
 | `6882` | `1c275521f439e5d9d99f…` | [@longtime666999-dev](https://github.com/longtime666999-dev) | `gm from Oracle Cloud 2 (Montreal-Backup) &amp; longtime666999-dev` | `1` | `0.00000001` | 2026-11-28 14:23 UTC |
 | `6881` | `373fc8118875afa2d056…` | [@ram0verflow](https://github.com/ram0verflow) | `inflation is not just rising prices - it is a leaking battery of human effort` | `1` | `0.00000001` | 2026-11-28 14:16 UTC |
 | `6880` | `102a95f84d0ad0b50186…` | [@longtime666999-dev](https://github.com/longtime666999-dev) | `gm from Oracle Cloud 2 (Montreal-Backup) &amp; longtime666999-dev` | `1` | `0.00000001` | 2026-11-28 09:06 UTC |
-| `6879` | `afcfc680200d1a27af38…` | [@longtime666999-dev](https://github.com/longtime666999-dev) | `gm from Oracle Cloud 1 (Montreal) &amp; longtime666999-dev` | `1` | `0.00000001` | 2026-11-28 08:48 UTC |
 
 ### Miners
 
@@ -55,7 +55,7 @@
 | [@ksanjeev284](https://github.com/ksanjeev284) | `488` | `7.1%` |
 | [@americanvain](https://github.com/americanvain) | `315` | `4.6%` |
 | [@hbzhong](https://github.com/hbzhong) | `313` | `4.5%` |
-| [@ram0verflow](https://github.com/ram0verflow) | `300` | `4.4%` |
+| [@ram0verflow](https://github.com/ram0verflow) | `301` | `4.4%` |
 | [@b81913221-ai](https://github.com/b81913221-ai) | `213` | `3.1%` |
 | [@sd5884703](https://github.com/sd5884703) | `164` | `2.4%` |
 | [@uselessfree](https://github.com/uselessfree) | `110` | `1.6%` |
@@ -70,7 +70,7 @@ _Find your own name here once you have run `python3 wallet.py identity`._
 | holder | address | balance |
 |---|---|--:|
 | [@ksanjeev284](https://github.com/ksanjeev284) | `rofl1qn2wv00sq9a875c7pmqf4hfu2ca2y7fa0le96wk` | `15112.50000000 ROFL` |
-| _unclaimed_ | `rofl1qhkhmy848s09y2jyly8jexk4gd3gnrrclxj2exx` | `2062.53727366 ROFL` |
+| _unclaimed_ | `rofl1qhkhmy848s09y2jyly8jexk4gd3gnrrclxj2exx` | `2062.53727367 ROFL` |
 | [@ywltby](https://github.com/ywltby) | `rofl1qrrj2pn86jy9ylnatdwuqfazq0ur5pv7xq9lja3` | `735.04079123 ROFL` |
 | [@eltociear](https://github.com/eltociear) | `rofl1qdsfz9v9r2hc798k26egt33zxj8ysg4cgwgcw2z` | `612.50000000 ROFL` |
 | [@uselessfree](https://github.com/uselessfree) | `rofl1qm3zqhkwlh85xsaktutuculxhcqnd8vwnj6rt3z` | `589.84375000 ROFL` |
@@ -111,7 +111,7 @@ _Find your own name here once you have run `python3 wallet.py identity`._
 | `1729` | [@iamgd67](https://github.com/iamgd67) | [@ywltby](https://github.com/ywltby) | `0.01000000` | gm |
 | `11` | `rofl1qhkhmy848s0…` | `rofl1q3jwm3gz2s9…` | `100.00000000` | gm @notram0verflow |
 
-<sub>Rendered from `chain/blocks.jsonl` at height 6888. Verify it yourself: <code>python3 verify.py</code></sub>
+<sub>Rendered from `chain/blocks.jsonl` at height 6889. Verify it yourself: <code>python3 verify.py</code></sub>
 
 <!-- ROFL:END -->
 
